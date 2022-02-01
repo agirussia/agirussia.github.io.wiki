@@ -37,16 +37,16 @@
 [https://aigents.medium.com/aigents-bot-for-telegram-groups-1dba32140047]
 
 На русском:
-[https://zen.yandex.ru/media/id/5f8c4c1d260bb44a15718921/chto-bot-aigents-umeet-v-telegram-5fcd08bf8f8c7853edb22bc8]
+https://zen.yandex.ru/media/id/5f8c4c1d260bb44a15718921/chto-bot-aigents-umeet-v-telegram-5fcd08bf8f8c7853edb22bc8
 
 Видео о проекте:
-[https://www.youtube.com/watch?v=-6dC4vFl0_8]
+https://www.youtube.com/watch?v=-6dC4vFl0_8
 
 Видео с нашего семинара:
-[https://www.youtube.com/watch?v=0_zMhAHzs_g]
+https://www.youtube.com/watch?v=0_zMhAHzs_g
 
 Итоги рейтингования направлений MVP-AGI:
-[https://www.facebook.com/groups/agirussia/posts/4167314376640442/]
+https://www.facebook.com/groups/agirussia/posts/4167314376640442/
 
 
  
