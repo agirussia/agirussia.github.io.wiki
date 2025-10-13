@@ -22,7 +22,7 @@
 
 * [Антон Колонин](Антон-Колонин)
 
-** Reinforcement and Experiential Learning: **
+**Reinforcement and Experiential Learning:**
 
 * [Предложения от Виктории](Виктория-REL)
 
