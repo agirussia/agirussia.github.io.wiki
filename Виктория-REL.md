@@ -26,6 +26,56 @@
 4. Перестройка онтологии: Gₖ₊₁ = Aₖ(Gₖ, E)
 
 # 2
+Может так понятнее:
+```
+class CognitiveSystem:
+    def init(self):
+        self.model = CurrentModel()
+        self.entropy_threshold = 0.85
+        self.coherence_threshold = 0.1
+        
+    def observe_environment(self):
+        while True:
+            # Мониторинг состояния системы
+            cognitive_entropy = self.calculate_entropy()
+            coherence_gap = self.detect_ontological_gap()
+            
+            # Проверка условий качественного перехода
+            if (cognitive_entropy > self.entropy_threshold and 
+                coherence_gap > self.coherence_threshold):
+                
+                print("🚨 КРИТИЧЕСКИЕ УСЛОВИЯ ВЫПОЛНЕНЫ")
+                print(f"Энтропия: {cognitive_entropy} > {self.entropy_threshold}")
+                print(f"Когерентный разрыв: {coherence_gap} > {self.coherence_threshold}")
+                
+                # АКТИВАЦИЯ КАЧЕСТВЕННОГО ПЕРЕХОДА
+                self.qualitative_leap()
+                break
+                
+    def qualitative_leap(self):
+        print("🎯 НАЧАЛО КАЧЕСТВЕННОГО ПЕРЕХОДА")
+        
+        # 1. Активация рефлексии
+        new_insights = self.reflect_on_failures()
+        
+        # 2. Деструкция старой модели
+        old_structure = self.deconstruct_model()
+        
+        # 3. Синтез новой модели
+        new_model = self.synthesize_new_ontology(old_structure, new_insights)
+        
+        # 4. Валидация и переход
+        if self.validate_new_model(new_model):
+            self.model = new_model
+            print("✅ КАЧЕСТВЕННЫЙ ПЕРЕХОД ЗАВЕРШЕН")
+            print(f"Новая сложность: {self.model.complexity} (было: {old_structure.complexity})")
+        else:
+            self.emergency_recovery()
+
+# Система постоянно мониторит свои пределы
+system = CognitiveSystem()
+system.observe_environment()
+```
 
 # 3
 Хорошо, я попробую первую пока
@@ -36,6 +86,7 @@
 У меня в итоге возникает решение этой задачи, но пока частичное, и его можно, конечно, улучшить будет. Пока так.
 Краткая формализация принципа (устойчивости состояния для такого  агента как робособака):
 
+```math
 \[
 \begin{aligned}
 & G_s = (V, E, W) \\
@@ -45,6 +96,8 @@
 & \text{и критерием целостности: } \kappa(G_s) \geq 0.9.
 \end{aligned}
 \]
+```
+
 
 Поясняю это, что подход здесь у меня такой: я формализую критерий устойчивости состояния [\kappa(G_s)] на основе комплексной оценки семантического графа [G_s] через алгебраическую связность ([\lambda_2]), уровень противоречий и близость к целям. В этом суть этого решения и идея, сделать чёткий порог для принятия решения по «приемлемости» или «устойчивости» состояния.
 
